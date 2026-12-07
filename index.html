@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty Posters — 20 Identities</title>
+<meta name="description" content="Twenty skincare and beauty posters, each with its own invented brand, typeface pairing and colour system.">
+<meta property="og:title" content="Beauty Posters — 20 Identities">
+<meta property="og:description" content="Twenty skincare and beauty posters, each with its own invented brand.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4efe8; --surface:#fbf8f3; --ink:#1d1a16; --muted:#5f574d; --line:#d9d0c4; --chip:#ebe3d8; --accent:#9b3d1f;
+  --shadow:0 1px 2px rgba(40,25,10,.06),0 12px 32px -12px rgba(40,25,10,.18);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#15120f; --surface:#1d1915; --ink:#f1ebe2; --muted:#b3a899; --line:#3a332b; --chip:#28221c; --accent:#e08a62; --shadow:0 12px 32px -12px rgba(0,0,0,.6)}
+}
+:root[data-theme="dark"]{--bg:#15120f; --surface:#1d1915; --ink:#f1ebe2; --muted:#b3a899; --line:#3a332b; --chip:#28221c; --accent:#e08a62; --shadow:0 12px 32px -12px rgba(0,0,0,.6)}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:15px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;text-decoration:none}
+nav ul{display:flex;gap:32px;list-style:none;font-size:14px;color:var(--muted)}
+nav ul a{text-decoration:none}
+nav ul a:hover{color:var(--ink)}
+.theme{background:none;border:1px solid var(--line);color:var(--ink);width:36px;height:36px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.theme svg{width:16px;height:16px}
+
+/* hero */
+.hero{padding:104px 0 64px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hero-top{display:grid;grid-template-columns:1.35fr 1fr;gap:64px;align-items:center}
+.fan{position:relative;height:520px}
+.fan img{position:absolute;top:50%;left:50%;width:300px;aspect-ratio:4/5;object-fit:cover;border-radius:12px;box-shadow:0 30px 60px -20px rgba(40,25,10,.45)}
+.fan img:nth-child(1){transform:translate(-112%,-46%) rotate(-9deg)}
+.fan img:nth-child(2){transform:translate(-50%,-54%);z-index:2}
+.fan img:nth-child(3){transform:translate(12%,-46%) rotate(9deg)}
+.hero h1{font-size:clamp(52px,6.6vw,96px);line-height:.92;letter-spacing:-.02em;margin:24px 0 40px;max-width:11ch}
+.hero h1 em{font-style:italic;color:var(--muted)}
+.hero-row{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:end}
+.lede{font-size:19px;color:var(--muted);max-width:52ch}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{padding:24px 0 0}
+.stat b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:44px;line-height:1}
+.stat span{font-size:13px;color:var(--muted)}
+
+/* strip */
+.strip{overflow:hidden;padding:40px 0 104px}
+.strip-track{display:flex;gap:16px;width:max-content;animation:slide 60s linear infinite}
+.strip img{width:200px;height:250px;object-fit:cover;border-radius:8px}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.strip-track{animation:none}}
+
+/* work */
+.head-row{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+h2{font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.01em}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:14px;font-weight:500;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;transition:.2s}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px}
+.card{cursor:pointer;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:0}
+.card .ph{border-radius:12px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:var(--chip)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover img,.card:focus-visible img{transform:scale(1.035)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:12px}
+.meta{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:16px}
+.meta h3{font-size:16px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.meta .no{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.sub{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin-top:4px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.card[hidden]{display:none}
+
+/* process */
+.process{padding:104px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px;counter-reset:s}
+.step{border-top:1px solid var(--ink);padding-top:24px}
+.step b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:28px;line-height:1.1;margin:8px 0}
+.step span{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.step p{font-size:15px;color:var(--muted)}
+
+/* system */
+.system{padding:0 0 104px}
+.sys{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+.box h4{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.box p{font-size:15px}
+.big{font-family:'Instrument Serif',serif;font-size:48px;line-height:1;margin-bottom:8px}
+
+footer{border-top:1px solid var(--line);padding:40px 0 64px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;color:var(--ink)}
+dialog::backdrop{background:rgba(12,10,8,.86);backdrop-filter:blur(6px)}
+.lb{display:grid;grid-template-columns:auto 360px;gap:40px;align-items:center;justify-content:center;height:100%;padding:40px 96px}
+.lb img{max-height:calc(100vh - 80px);width:auto;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.panel{background:var(--surface);border-radius:12px;padding:32px}
+.panel .no{font-size:13px;color:var(--muted)}
+.panel h3{font-size:22px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin:8px 0 4px}
+.panel .prod{font-family:'Instrument Serif',serif;font-size:32px;line-height:1.1;margin-bottom:24px}
+.panel dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+.panel dt{color:var(--muted)}
+.panel dd{display:flex;align-items:center;gap:8px}
+.panel .dl{display:inline-flex;margin-top:24px;font-size:14px;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.ctrl{position:fixed;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
+.ctrl:hover{background:rgba(255,255,255,.18)}
+.ctrl svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.close{top:24px;right:24px}.prev{left:24px;top:50%;margin-top:-24px}.next{right:24px;top:50%;margin-top:-24px}
+
+/* floating WhatsApp button */
+.wa{position:fixed;right:24px;bottom:24px;z-index:30;display:flex;align-items:center;gap:8px;height:56px;padding:0 24px 0 16px;border-radius:999px;background:#1f8f4e;color:#fff;text-decoration:none;font-size:15px;font-weight:600;box-shadow:0 10px 30px -8px rgba(15,80,40,.55);transition:transform .2s,box-shadow .2s}
+.wa:hover{transform:translateY(-2px);box-shadow:0 14px 34px -8px rgba(15,80,40,.65)}
+.wa:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.wa svg{width:28px;height:28px;flex:none}
+
+@media (max-width:980px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-row,.hero-top{grid-template-columns:1fr;gap:40px}
+  .fan{height:420px}
+  .fan img{width:230px}
+  .steps,.sys{grid-template-columns:repeat(2,1fr)}
+  .lb{grid-template-columns:1fr;padding:80px 24px 24px;overflow:auto;align-items:start}
+  .lb img{max-height:70vh;margin:0 auto}
+  .panel{max-width:560px;margin:0 auto;width:100%}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  nav ul{display:none}
+  .hero{padding:64px 0 40px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat b{font-size:36px}
+  .grid{grid-template-columns:1fr 1fr;gap:24px 12px}
+  .meta h3{font-size:13px;letter-spacing:.1em}
+  .meta .no{display:none}
+  .sub{font-size:12px}
+  .steps,.sys{grid-template-columns:1fr}
+  .strip img{width:140px;height:175px}
+  .fan{height:300px}
+  .fan img{width:150px}
+  .prev,.next{top:auto;bottom:16px;margin:0}
+  .wa{right:16px;bottom:16px;width:56px;padding:0;justify-content:center}
+  .wa span{display:none}
+}
+</style>
+</head>
+<body>
+
+<a class="wa" href="https://wa.me/212714042851" target="_blank" rel="noopener" aria-label="Contact on WhatsApp: +212 714 042 851">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1 1.1-3.9-.3-.4A10.6 10.6 0 0 1 5.4 16C5.4 10.2 10.2 5.4 16 5.4S26.6 10.2 26.6 16 21.8 26.7 16 26.7zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">Beauty / 20</a>
+  <ul><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#system">System</a></li></ul>
+  <button class="theme" id="theme" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-top">
+    <div>
+      <div class="eyebrow">Poster series · Skincare &amp; beauty</div>
+      <h1 class="serif">Twenty bottles, <em>twenty identities.</em></h1>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <img src="img/thumb/d02.jpg" alt=""><img src="img/thumb/d07.jpg" alt=""><img src="img/thumb/d16.jpg" alt="">
+    </div>
+  </div>
+  <div class="hero-row">
+    <p class="lede">A series of product posters for the beauty niche. Every poster has its own invented brand, its own pair of typefaces and its own colour, built around one product on a seamless studio background.</p>
+    <div class="stats">
+      <div class="stat"><b>20</b><span>posters</span></div>
+      <div class="stat"><b>20</b><span>invented brands</span></div>
+      <div class="stat"><b>40</b><span>typefaces</span></div>
+      <div class="stat"><b>4:5</b><span>2160 × 2700 px</span></div>
+    </div>
+  </div>
+</div></header>
+
+<div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
+
+<main id="work"><div class="wrap">
+  <div class="head-row">
+    <h2 class="serif">The work</h2>
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button aria-pressed="true" data-f="all">All</button>
+      <button aria-pressed="false" data-f="skin">Skincare</button>
+      <button aria-pressed="false" data-f="makeup">Makeup</button>
+      <button aria-pressed="false" data-f="body">Hair, body &amp; tools</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></main>
+
+<section class="process" id="process"><div class="wrap">
+  <div class="eyebrow">Process</div>
+  <h2 class="serif" style="margin-top:16px">One product, one layer of type.</h2>
+  <div class="steps">
+    <div class="step"><span>01</span><b>Identity</b><p>Product, brand name, mood, two typefaces, one accent colour, one layout. Every brand name was checked against existing brands.</p></div>
+    <div class="step"><span>02</span><b>Product photo</b><p>A single product on a plain seamless background, no text and no props, generated as a clean studio shot.</p></div>
+    <div class="step"><span>03</span><b>Type layer</b><p>Headline, three product facts, one button and small graphic details, written in HTML and CSS on top of the photo.</p></div>
+    <div class="step"><span>04</span><b>Review</b><p>Each poster checked by eye: no text over the product, 16 px minimum gaps, 60 px margins, no orphan words.</p></div>
+  </div>
+</div></section>
+
+<section class="system" id="system"><div class="wrap">
+  <div class="eyebrow">System</div>
+  <h2 class="serif" style="margin-top:16px">Same rules, different voices.</h2>
+  <div class="sys">
+    <div class="box"><h4>Canvas</h4><div class="big">1080 × 1350</div><p>Exported at 2×. 60 px margins, spacing from a fixed scale: 8, 16, 24, 40, 64, 104.</p></div>
+    <div class="box"><h4>Type</h4><div class="big">2 fonts · 4 sizes</div><p>A display face for the headline, a text face for everything else. Headlines are one or two words.</p></div>
+    <div class="box"><h4>Colour</h4><div class="big">1 accent</div><p>The accent appears only on the button. The background is extended from the photo itself.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Beauty / 20 — poster series, 2026.</span>
+  <span>All brands are invented. Product photos generated with AI tools; layout and type designed and reviewed by hand.</span>
+</div></footer>
+
+<dialog id="lb" aria-label="Poster viewer">
+  <div class="lb" tabindex="-1" autofocus style="outline:none">
+    <img id="lbImg" alt="">
+    <div class="panel">
+      <div class="no" id="lbNo"></div>
+      <h3 id="lbBrand"></h3>
+      <div class="prod" id="lbProd"></div>
+      <dl>
+        <dt>Mood</dt><dd id="lbMood"></dd>
+        <dt>Type</dt><dd id="lbType"></dd>
+        <dt>Accent</dt><dd id="lbAccent"></dd>
+        <dt>Category</dt><dd id="lbCat"></dd>
+      </dl>
+      <a class="dl" id="lbDl" download>Download full size ↓</a>
+    </div>
+  </div>
+  <button class="ctrl close" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="ctrl prev" id="lbPrev" aria-label="Previous poster"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="ctrl next" id="lbNext" aria-label="Next poster"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+</dialog>
+
+<script>
+const D = [
+  ['Solquen','Vitamin C serum','skin','Fresh citrus morning','Fraunces + Inter','#b7410e'],
+  ['Osselyne','Hyaluronic serum','skin','Cool clinical water','Cormorant Garamond + Manrope','#1f4fd1'],
+  ['Nuithra','Night cream','skin','Midnight calm','Playfair Display + Jost','#252a6e'],
+  ['Rizelle','Rice toner','skin','Japanese minimal','Shippori Mincho + Zen Kaku Gothic','#7a4b24'],
+  ['Verdalyn','Clay mask','skin','Earthy botanical','DM Serif Display + DM Sans','#a9502a'],
+  ['Midiré','Sunscreen SPF 50','skin','Bright summer','Syne + Space Grotesk','#e4570a'],
+  ['Petalune','Lip oil','makeup','Soft romantic','Italiana + Karla','#b5175a'],
+  ['Ambressa','Body oil','body','Warm golden luxe','Bodoni Moda + Montserrat','#f2bd4a'],
+  ['Lidara','Eye cream','skin','Clinical lab','Outfit + IBM Plex Mono','#2453e0'],
+  ['Brumina','Face mist','skin','Airy and fresh','Josefin Sans + Lora','#0d6b63'],
+  ['Vaumire','Retinol serum','skin','Dark minimal','Instrument Serif + Inter Tight','#5b2bc4'],
+  ['Melkara','Cleansing balm','skin','Warm honey','Gloock + Figtree','#963512'],
+  ['Teintval','Foundation','makeup','Bold editorial','Bebas Neue + Work Sans','#b3123f'],
+  ['Rougerain','Lipstick','makeup','Classic glamour','Rozha One + Poppins','#8f1034'],
+  ['Pierrelle','Shampoo','body','Modern mineral','Unbounded + Rubik','#a64b06'],
+  ['Olvantha','Hair oil','body','Mediterranean heritage','Cinzel + Raleway','#7a4a0c'],
+  ['Morvelle','Mascara','makeup','Night drama','Anton + Barlow','#d61f45'],
+  ['Quarzelia','Gua sha & roller','body','Serene crystal','Marcellus + Nunito Sans','#b0566c'],
+  ['Kaffora','Coffee body scrub','body','Rich café','Young Serif + Sora','#fff1dc'],
+  ['Laquemire','Nail polish','makeup','Parisian chic','Prata + Plus Jakarta Sans','#7d1b2c'],
+];
+const CAT = {skin:'Skincare', makeup:'Makeup', body:'Hair, body & tools'};
+const pad = n => String(n).padStart(2,'0');
+const grid = document.getElementById('grid');
+
+grid.innerHTML = D.map((d,i)=>`
+  <button class="card" data-i="${i}" data-c="${d[2]}" aria-label="Open poster ${pad(i+1)}, ${d[0]} ${d[1]}">
+    <div class="ph"><img src="img/thumb/d${pad(i+1)}.jpg" alt="${d[0]} ${d[1]} poster" loading="lazy" width="720" height="900"></div>
+    <div class="meta"><h3>${d[0]}</h3><span class="no">N° ${pad(i+1)}</span></div>
+    <div class="sub"><span class="dot" style="background:${d[5]}"></span>${d[1]}</div>
+  </button>`).join('');
+
+// moving strip (duplicated for a seamless loop)
+const order = [1,6,13,9,17,4,11,20,7,15,2,18,10,14,3,19,8,12,5,16];
+const strip = order.map(n=>`<img src="img/thumb/d${pad(n)}.jpg" alt="" loading="lazy">`).join('');
+document.getElementById('strip').innerHTML = strip + strip;
+
+// filters
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed', x===b));
+  const f = b.dataset.f;
+  grid.querySelectorAll('.card').forEach(c=>c.hidden = !(f==='all' || c.dataset.c===f));
+}));
+
+// lightbox
+const lb = document.getElementById('lb');
+let cur = 0;
+const visible = () => [...grid.querySelectorAll('.card:not([hidden])')].map(c=>+c.dataset.i);
+function show(i){
+  cur = i; const d = D[i], n = pad(i+1);
+  lbImg.src = `img/full/d${n}.jpg`; lbImg.alt = `${d[0]} ${d[1]} poster`;
+  lbNo.textContent = `N° ${n} / 20`; lbBrand.textContent = d[0]; lbProd.textContent = d[1];
+  lbMood.textContent = d[3]; lbType.textContent = d[4]; lbCat.textContent = CAT[d[2]];
+  lbAccent.innerHTML = `<span class="dot" style="background:${d[5]}"></span>${d[5]}`;
+  lbDl.href = `img/full/d${n}.jpg`; lbDl.setAttribute('download', `${d[0].toLowerCase()}-poster.jpg`);
+}
+function step(k){ const v = visible(); show(v[(v.indexOf(cur)+k+v.length)%v.length]); }
+grid.addEventListener('click',e=>{ const c = e.target.closest('.card'); if(!c) return; show(+c.dataset.i); lb.showModal(); });
+lbClose.onclick = ()=>lb.close();
+lbPrev.onclick = ()=>step(-1);
+lbNext.onclick = ()=>step(1);
+lb.addEventListener('click',e=>{ if(e.target.classList.contains('lb')) lb.close(); });
+document.addEventListener('keydown',e=>{ if(!lb.open) return; if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1); });
+
+// direct link to a poster: index.html#p07 opens poster 7
+const m = location.hash.match(/^#p(\d{1,2})$/);
+if (m && D[+m[1]-1]) { show(+m[1]-1); lb.showModal(); }
+
+// theme toggle
+const root = document.documentElement;
+try { const t = localStorage.getItem('theme'); if (t) root.dataset.theme = t; } catch(e) {}
+document.getElementById('theme').onclick = ()=>{
+  const dark = root.dataset.theme ? root.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch(e) {}
+};
+</script>
+</body>
+</html>
